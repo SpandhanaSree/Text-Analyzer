@@ -1,4 +1,3 @@
-
 package com.challenge.textanalyzer;
 
 import org.springframework.http.HttpStatus;
@@ -9,7 +8,7 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "https://text-analyzer-navy.vercel.app")
 public class TextAnalyzerController {
 
     private final TextAnalyzer textAnalyzer;
