@@ -22,7 +22,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://localhost:8080/api/analyze",
+        "https://text-analyzer-backend-zyqt.onrender.com/api/analyze",
         {
           method: "POST",
           headers: {
