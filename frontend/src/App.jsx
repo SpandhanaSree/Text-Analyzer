@@ -22,7 +22,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "https://text-analyzer-backend-zyqt.onrender.com/api/analyze",
+        "https://text-analyzer-backend-bzk0.onrender.com/api/analyze",
         {
           method: "POST",
           headers: {
